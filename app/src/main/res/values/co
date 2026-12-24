@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aura_fondo">#0B0720</color>
+    <color name="aura_fondo_2">#1A0F3C</color>
+    <color name="aura_violeta">#8B5CF6</color>
+    <color name="aura_turquesa">#22F5D0</color>
+    <color name="aura_naranja">#FF8A3D</color>
+    <color name="aura_texto">#F5F3FF</color>
+    <color name="aura_texto_suave">#A9A3C9</color>
+    <color name="aura_tarjeta">#1E1442</color>
+</resources>
